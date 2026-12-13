@@ -33,7 +33,7 @@ export const copy = {
   cta: 'Заказать креативы',
   ctaSame: 'Хочу такие же',
   ctaSimilar: 'Заказать похожий креатив',
-  proof: { count: 500, label: 'креативов сделано', aria: 'Более 500 креативов сделано — смотреть работы' },
+  proof: { count: 250, label: 'креативов сделано', aria: 'Более 250 креативов сделано — смотреть работы' },
   heroAlt: 'Пример рекламного креатива',
   // portfolio alts rotate through these so the pictures do not repeat one phrase; {name} is the work name
   workAlts: ['Рекламный креатив «{name}»', 'Креатив для таргета «{name}»', 'Рекламный баннер «{name}»', 'Дизайн рекламного креатива «{name}»', 'Креатив для рекламы в соцсетях «{name}»'],
