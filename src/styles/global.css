@@ -141,7 +141,7 @@ img, svg { display: block; }
   .hero-actions .btn-ghost { background: rgba(255, 255, 255, .06); backdrop-filter: blur(14px) saturate(1.3); }
 }
 @media (prefers-reduced-motion: reduce) { .hero-mark { animation: none; transition: none; } }
-.hero h1 .grad { background: linear-gradient(100deg, #fff 0%, #e4ff9c 30%, #b6ff1a 50%, #c4b5fd 80%, #fff 100%) 0 0 / 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: word .85s both var(--ease), grad 6s ease-in-out infinite alternate; padding: .08em 0 .24em; margin: -.08em 0 -.24em; }
+.hero h1 .grad { background: linear-gradient(100deg, #fff 0%, #e4ff9c 30%, #b6ff1a 55%, #d9ff7a 80%, #fff 100%) 0 0 / 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: word .85s both var(--ease), grad 6s ease-in-out infinite alternate; padding: .08em 0 .24em; margin: -.08em 0 -.24em; }
 .tg-grad { background: linear-gradient(100deg, #c4b5fd 0%, #8b5cf6 30%, #7c3aed 55%, #ddd6fe 80%, #8b5cf6 100%) 0 0 / 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: grad 5s ease-in-out infinite alternate; padding: .06em 0 .2em; margin: -.06em 0 -.2em; }
 #works-title .tg-grad { font-weight: 700; }
 .red-grad { background: linear-gradient(100deg, #d9ff7a 0%, #b6ff1a 30%, #7fd400 55%, #e4ff9c 80%, #b6ff1a 100%) 0 0 / 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: grad 5s ease-in-out infinite alternate; padding: .06em 0 .2em; margin: -.06em 0 -.2em; }
