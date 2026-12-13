@@ -1,0 +1,56 @@
+---
+// Showcase for any portfolio: a phone with a Pinterest-style feed of works that scrolls up in an endless loop.
+// Two columns with tiles of different heights; each column holds its works twice, so the loop has no seam.
+// Images load eagerly at low priority: lazy images clipped by the overflow would never start loading.
+import Logo from '../Logo.astro';
+import { brand, works } from '../../site';
+const pool = works.items.filter((w) => !('hideInHero' in w && w.hideInHero)).slice(0, 20);
+const cols = [pool.filter((_, i) => i % 2 === 0), pool.filter((_, i) => i % 2 === 1)];
+const ratios = [['1', '4 / 5', '5 / 4', '4 / 5', '1'], ['4 / 5', '1', '4 / 5', '5 / 4', '1']];
+---
+<div class="phone">
+  <div class="phone-in grid-screen">
+    <div class="status">
+      <span>9:41</span>
+      <i class="island"></i>
+      <span class="status-icons">
+        <svg viewBox="0 0 18 12" width="18" height="12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="5.5" width="3" height="6.5" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/></svg>
+        <svg viewBox="0 0 27 12" width="27" height="12"><rect x=".5" y=".5" width="23" height="11" rx="3.5" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="20" height="8" rx="2"/><path d="M25 4v4c.8-.3 1.3-1.1 1.3-2S25.8 4.3 25 4Z" opacity=".4"/></svg>
+      </span>
+    </div>
+    <div class="feed-bar"><span class="feed-logo"><Logo /></span><b>{brand.name}</b></div>
+    <div class="feed" data-feed>
+      {cols.map((col, c) => (
+        <div class="feed-col" style={`--dur:${c ? 58 : 50}s`}>
+          {[0, 1].map((copy) => (
+            <div class="feed-set" aria-hidden={copy ? 'true' : undefined}>
+              {col.map((w, i) => <img src={`/works/${w.file}-md.webp`} srcset={`/works/${w.file}-md.webp 240w, /works/${w.file}.webp 400w`} sizes="160px" width="240" height="240" alt="" style={`aspect-ratio:${ratios[c][i % 5]}`} loading="eager" fetchpriority="low" decoding="async" />)}
+            </div>
+          ))}
+        </div>
+      ))}
+    </div>
+  </div>
+</div>
+
+<script>
+  // Run the feed only while the phone is on screen
+  const feed = document.querySelector<HTMLElement>('[data-feed]');
+  if (feed) new IntersectionObserver(([e]) => feed.classList.toggle('run', e.isIntersecting)).observe(feed);
+</script>
+
+<style>
+  .grid-screen { background: #0e0e0e; }
+  .feed-bar { display: flex; align-items: center; gap: 8px; padding: 2px 16px 12px; color: #fff; }
+  .feed-logo { display: grid; width: 22px; height: 22px; }
+  .feed-logo :global(svg) { width: 100%; height: 100%; }
+  .feed-bar b { font: 700 17px/1 var(--sans); letter-spacing: -.01em; }
+  .feed { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; height: 330px; padding: 0 10px; overflow: hidden; -webkit-mask-image: linear-gradient(transparent, #000 4%, #000 85%, transparent); mask-image: linear-gradient(transparent, #000 7%, #000 85%, transparent); }
+  .feed-col { display: flex; flex-direction: column; animation: feed-up var(--dur) linear infinite; animation-play-state: paused; }
+  .feed.run .feed-col { animation-play-state: running; }
+  .feed-set { display: flex; flex-direction: column; gap: 8px; padding-bottom: 8px; }
+  .feed img { display: block; width: 100%; height: auto; object-fit: cover; border-radius: 14px; background: #1a1a1a; }
+  @keyframes feed-up { to { transform: translateY(-50%); } }
+  @media (max-width: 1023px) { .feed { height: 294px; } }
+  @media (prefers-reduced-motion: reduce) { .feed-col { animation: none; } }
+</style>
