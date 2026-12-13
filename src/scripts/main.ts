@@ -34,11 +34,11 @@ document.querySelectorAll<HTMLImageElement>('.ava img, .chat img').forEach(skele
 
 // Hero counters count up once after the first screen settles
 if (!reduce) document.querySelectorAll<HTMLElement>('[data-count]').forEach((counter) => {
-  const target = +counter.dataset.count!;
+  const target = +counter.dataset.count!, dec = (counter.dataset.count!.split('.')[1] || '').length;
   counter.textContent = '0';
   setTimeout(() => {
     const t0 = performance.now(), dur = 1400;
-    const step = (t: number) => { const k = Math.min(1, (t - t0) / dur); counter.textContent = String(Math.round(target * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(step); };
+    const step = (t: number) => { const k = Math.min(1, (t - t0) / dur); counter.textContent = (target * (1 - Math.pow(1 - k, 3))).toFixed(dec).replace('.', ','); if (k < 1) requestAnimationFrame(step); };
     requestAnimationFrame(step);
   }, 900);
 });

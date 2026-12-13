@@ -61,7 +61,7 @@ const ld = [
             <span class="ava-stack" aria-hidden="true">{post.covers.map((c) => <img src={`/works/${c}-sm.webp`} width="54" height="54" alt="" loading="lazy" decoding="async" />)}</span>
             <p class="side-cta-title">{copy.post.sideTitle}</p>
             <p class="side-cta-text">{copy.post.sideText}</p>
-            <a class="btn btn-light btn-sm" href={brand.telegram} target="_blank" rel="noopener" data-glow><SocialIcon name="tg-badge" class="tg-badge" />{copy.cta}<i class="glow"></i></a>
+            <a class="btn btn-light btn-sm" href={brand.telegram} target="_blank" rel="noopener" data-glow><SocialIcon name="tg-badge" class="tg-badge" /><span class="t-long">{copy.cta}</span><span class="t-short">{'ctaShort' in copy ? (copy as any).ctaShort : 'Заказать'}</span><i class="glow"></i></a>
           </div>
           {post.toc.length > 2 && (
             <nav class="toc" aria-label="Содержание" data-toc>

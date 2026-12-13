@@ -946,3 +946,34 @@ img, svg { display: block; }
 @media (max-width: 1023px) { [data-works="portrait"] .work { width: calc((100% - 24px) / 2); } }
 @media (max-width: 767px) { [data-works="portrait"] .work { width: calc((100% - 14px) / 2); } [data-works="portrait"] .ava { border-radius: 14px; } [data-works="portrait"] .lightbox { width: min(84vw, 340px, calc((88dvh - 150px) * 9 / 16)); } }
 @media (max-width: 360px) { [data-works="portrait"] .work { width: calc((100% - 10px) / 2); } }
+/* Short one-line labels never wrap (rule for all sites): buttons, codes, captions, names, menu links stay on one line.
+   On narrow phones they switch to shorter wording (.t-long / .t-short) and tighter spacing instead of breaking. */
+.btn, .work-name, .post-works figcaption, .lightbox-title b, .lightbox-title span, .gift-code b, .gift-code-label, .sheet-links a, .notch-text, .err-btn { white-space: nowrap; }
+.t-short, .t-short-xs { display: none; }
+@media (max-width: 379px) {
+  .t-long { display: none; }
+  .t-short { display: inline; }
+  .btn { padding-inline: 16px; gap: 10px; }
+  .sheet-links { font-size: 28px; line-height: 36px; }
+  .gift-code { gap: 10px; padding: 0 10px 0 14px; }
+  .gift-code b { font-size: 16px; letter-spacing: .04em; }
+  .prose .post-cta { padding: 20px 14px; }
+  .prose .post-cta a { padding-inline: 10px; font-size: 14px; }
+  [data-works="portrait"] .lightbox { width: min(calc(100vw - 24px), 340px); }
+  .lightbox-bar { gap: 8px; }
+  .lightbox-nav { gap: 4px; }
+  .lightbox-nav .round { width: 40px; height: 40px; }
+  .lightbox-title b { font-size: 15px; }
+  [data-works="portrait"] .lightbox-media { aspect-ratio: auto; height: min(calc(88dvh - 190px), calc(92vw * 16 / 9)); }
+  .lightbox-title span { display: none; }
+}
+@media (max-width: 339px) {
+  .gift-code-label, .lightbox-title span { display: none; }
+  .lightbox-bar { flex-wrap: wrap; justify-content: center; row-gap: 10px; }
+  .lightbox-title { flex: 1 1 100%; align-items: center; }
+  [data-works="portrait"] .lightbox-media { height: min(calc(88dvh - 240px), calc(92vw * 16 / 9)); }
+}
+@media (max-width: 319px) {
+  .t-long-xs { display: none; }
+  .t-short-xs { display: inline; }
+}

@@ -81,7 +81,7 @@ faq:
 
 Вес файла — до 512 КБ, форматы JPG, PNG или GIF. Баннер можно сделать в 2–3 раза крупнее блока (например, 640×960 вместо 320×480), чтобы он был чётким на экранах с высокой плотностью. Как сделать такой баннер заметным — в статье про [баннеры для РСЯ и Директа](/blog/bannery-dlya-rsya/).
 
-<div class="post-cta"><p>Сделаем креатив и адаптируем под все нужные размеры</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Заказать креативы</a></div>
+<div class="post-cta"><p>Сделаем креатив и адаптируем под все нужные размеры</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Заказать креативы</span><span class="t-short-xs">Заказать</span></a></div>
 
 ## Авито
 

@@ -44,7 +44,7 @@ faq:
 9. **Ограничения:** что нельзя писать и показывать (требования ниши, бренда, площадки).
 10. **Количество:** сколько концепций нужно для теста.
 
-<div class="post-cta"><p>Пришлите ТЗ в Telegram — предложим идеи и назовём цену</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Обсудить креативы</a></div>
+<div class="post-cta"><p>Пришлите ТЗ в Telegram — предложим идеи и назовём цену</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Обсудить креативы</span><span class="t-short-xs">Обсудить</span></a></div>
 
 ## Частые ошибки в ТЗ
 
@@ -53,10 +53,10 @@ faq:
 Особенно важен текст. Креатив читают за секунду, поэтому на нём остаётся заголовок и пара коротких тезисов. Если текста много, дизайнер может помочь сократить его — это часто даёт больше, чем любые визуальные эффекты.
 
 <div class="post-works">
-<figure><img src="/works/tov-dnk-md.webp" width="240" height="300" alt="Рекламный креатив про голос и ДНК бренда" loading="lazy" decoding="async"><figcaption>TOV и ДНК бренда</figcaption></figure>
-<figure><img src="/works/dizayner-ne-obyazan-md.webp" width="240" height="300" alt="Креатив для рекламы курса для дизайнеров" loading="lazy" decoding="async"><figcaption>Дизайнер не обязан</figcaption></figure>
-<figure><img src="/works/vopros-otvet-md.webp" width="240" height="300" alt="Рекламный креатив в формате вопрос-ответ" loading="lazy" decoding="async"><figcaption>Вопрос — ответ</figcaption></figure>
-<figure><img src="/works/zabota-md.webp" width="240" height="300" alt="Креатив для рекламы салона красоты" loading="lazy" decoding="async"><figcaption>Забота в салоне</figcaption></figure>
+<figure><img src="/works/tov-dnk-md.webp" width="240" height="300" alt="Рекламный креатив про голос и ДНК бренда" loading="lazy" decoding="async"><figcaption>ДНК бренда</figcaption></figure>
+<figure><img src="/works/dizayner-ne-obyazan-md.webp" width="240" height="300" alt="Креатив для рекламы курса для дизайнеров" loading="lazy" decoding="async"><figcaption>Курс дизайна</figcaption></figure>
+<figure><img src="/works/vopros-otvet-md.webp" width="240" height="300" alt="Рекламный креатив в формате вопрос-ответ" loading="lazy" decoding="async"><figcaption>Вопросы</figcaption></figure>
+<figure><img src="/works/zabota-md.webp" width="240" height="300" alt="Креатив для рекламы салона красоты" loading="lazy" decoding="async"><figcaption>Салон красоты</figcaption></figure>
 </div>
 
 ## Если ТЗ нет совсем

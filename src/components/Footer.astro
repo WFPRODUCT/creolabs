@@ -17,7 +17,7 @@ const year = new Date(import.meta.env.BUILD_DATE ?? Date.now()).getFullYear();
         <div class="grain" aria-hidden="true"></div>
         <h2>{footer.ctaTitle}</h2>
         <p>{footer.ctaText}</p>
-        <a class="btn btn-light" href={brand.telegram} target="_blank" rel="noopener" data-glow><SocialIcon name="tg-badge" class="tg-badge" />{copy.cta}<i class="glow"></i></a>
+        <a class="btn btn-light" href={brand.telegram} target="_blank" rel="noopener" data-glow><SocialIcon name="tg-badge" class="tg-badge" /><span class="t-long">{copy.cta}</span><span class="t-short">{'ctaShort' in copy ? (copy as any).ctaShort : 'Заказать'}</span><i class="glow"></i></a>
       </div>
       <div class="footer-links">
         <div class="link-groups">

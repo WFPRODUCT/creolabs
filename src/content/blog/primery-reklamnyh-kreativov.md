@@ -23,10 +23,10 @@ faq:
 В бьюти покупают результат и доверие к мастеру. Поэтому в центре — лицо, кожа, руки или до/после, а оффер короткий: процедура и выгода.
 
 <div class="post-works">
-<figure><img src="/works/aestel-md.webp" width="240" height="300" alt="Рекламный креатив клиники косметологии со скидкой" loading="lazy" decoding="async"><figcaption>День красоты в клинике</figcaption></figure>
+<figure><img src="/works/aestel-md.webp" width="240" height="300" alt="Рекламный креатив клиники косметологии со скидкой" loading="lazy" decoding="async"><figcaption>День красоты</figcaption></figure>
 <figure><img src="/works/smas-md.webp" width="240" height="300" alt="Креатив для рекламы процедуры SMAS-лифтинга" loading="lazy" decoding="async"><figcaption>SMAS-лифтинг</figcaption></figure>
-<figure><img src="/works/permanent-md.webp" width="240" height="300" alt="Креатив для таргета мастера перманентного макияжа" loading="lazy" decoding="async"><figcaption>Мастер перманента</figcaption></figure>
-<figure><img src="/works/lazernaya-epilyatsiya-md.webp" width="240" height="300" alt="Рекламный баннер лазерной эпиляции" loading="lazy" decoding="async"><figcaption>Лазерная эпиляция</figcaption></figure>
+<figure><img src="/works/permanent-md.webp" width="240" height="300" alt="Креатив для таргета мастера перманентного макияжа" loading="lazy" decoding="async"><figcaption>Перманент</figcaption></figure>
+<figure><img src="/works/lazernaya-epilyatsiya-md.webp" width="240" height="300" alt="Рекламный баннер лазерной эпиляции" loading="lazy" decoding="async"><figcaption>Эпиляция</figcaption></figure>
 </div>
 
 **Что работает:** чистая кожа крупным планом, светлая палитра для клиник и яркая для мастеров, цена или скидка рядом с названием процедуры, имя мастера как бренд.
@@ -36,15 +36,15 @@ faq:
 Здесь продают не продукт, а человека и его метод. Лицо эксперта, тема крупным шрифтом и понятный бесплатный вход: вебинар, урок, гайд.
 
 <div class="post-works">
-<figure><img src="/works/angliyskiy-md.webp" width="240" height="300" alt="Креатив для рекламы курса английского языка" loading="lazy" decoding="async"><figcaption>Уроки английского</figcaption></figure>
+<figure><img src="/works/angliyskiy-md.webp" width="240" height="300" alt="Креатив для рекламы курса английского языка" loading="lazy" decoding="async"><figcaption>Английский</figcaption></figure>
 <figure><img src="/works/pyatyy-potok-md.webp" width="240" height="300" alt="Рекламный креатив набора на поток онлайн-курса" loading="lazy" decoding="async"><figcaption>Пятый поток</figcaption></figure>
-<figure><img src="/works/masshtab-md.webp" width="240" height="300" alt="Креатив для рекламы вебинара по масштабированию бизнеса" loading="lazy" decoding="async"><figcaption>Масштабирование бизнеса</figcaption></figure>
-<figure><img src="/works/haos-marketing-md.webp" width="240" height="300" alt="Креатив для таргета курса по маркетингу" loading="lazy" decoding="async"><figcaption>Хаос в маркетинге</figcaption></figure>
+<figure><img src="/works/masshtab-md.webp" width="240" height="300" alt="Креатив для рекламы вебинара по масштабированию бизнеса" loading="lazy" decoding="async"><figcaption>Рост бизнеса</figcaption></figure>
+<figure><img src="/works/haos-marketing-md.webp" width="240" height="300" alt="Креатив для таргета курса по маркетингу" loading="lazy" decoding="async"><figcaption>Маркетинг</figcaption></figure>
 </div>
 
 **Что работает:** заголовок-боль («Устали от хаоса в маркетинге?»), дедлайн набора («Пятый поток, мест ограничено»), живое фото эксперта вместо стока, одна кнопка.
 
-<div class="post-cta"><p>Сделаем такие же креативы под вашу нишу за 1–2 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Заказать креативы</a></div>
+<div class="post-cta"><p>Сделаем такие же креативы под вашу нишу за 1–2 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Заказать креативы</span><span class="t-short-xs">Заказать</span></a></div>
 
 ## Услуги: юристы, маркетологи, агентства
 
@@ -52,9 +52,9 @@ faq:
 
 <div class="post-works">
 <figure><img src="/works/advokat-md.webp" width="240" height="300" alt="Креатив для рекламы адвоката с цифрами опыта" loading="lazy" decoding="async"><figcaption>Адвокат</figcaption></figure>
-<figure><img src="/works/dogovor-arendy-md.webp" width="240" height="300" alt="Рекламный креатив юриста про ошибки в договоре аренды" loading="lazy" decoding="async"><figcaption>Договор аренды</figcaption></figure>
-<figure><img src="/works/kachestvennyy-trafik-md.webp" width="240" height="300" alt="Креатив для рекламы услуг по трафику" loading="lazy" decoding="async"><figcaption>Качественный трафик</figcaption></figure>
-<figure><img src="/works/chernyy-trafik-md.webp" width="240" height="300" alt="Креатив агентства по закупке трафика" loading="lazy" decoding="async"><figcaption>Чёрный трафик</figcaption></figure>
+<figure><img src="/works/dogovor-arendy-md.webp" width="240" height="300" alt="Рекламный креатив юриста про ошибки в договоре аренды" loading="lazy" decoding="async"><figcaption>Аренда</figcaption></figure>
+<figure><img src="/works/kachestvennyy-trafik-md.webp" width="240" height="300" alt="Креатив для рекламы услуг по трафику" loading="lazy" decoding="async"><figcaption>Трафик</figcaption></figure>
+<figure><img src="/works/chernyy-trafik-md.webp" width="240" height="300" alt="Креатив агентства по закупке трафика" loading="lazy" decoding="async"><figcaption>Чёрный</figcaption></figure>
 </div>
 
 **Что работает:** «5 лет опыта, 1000+ клиентов» крупно, тёмная строгая палитра, заголовок-вопрос, бесплатная консультация как первый шаг.
@@ -64,10 +64,10 @@ faq:
 Креатив вакансии должен за секунду ответить: кого ищут, на каких условиях и как откликнуться. Яркий цвет помогает выделиться среди рекламы товаров.
 
 <div class="post-works">
-<figure><img src="/works/operator-chata-md.webp" width="240" height="300" alt="Рекламный креатив вакансии оператора чата" loading="lazy" decoding="async"><figcaption>Оператор чата</figcaption></figure>
-<figure><img src="/works/shveya-md.webp" width="240" height="300" alt="Креатив для рекламы вакансии швеи" loading="lazy" decoding="async"><figcaption>Вакансия швеи</figcaption></figure>
+<figure><img src="/works/operator-chata-md.webp" width="240" height="300" alt="Рекламный креатив вакансии оператора чата" loading="lazy" decoding="async"><figcaption>Оператор</figcaption></figure>
+<figure><img src="/works/shveya-md.webp" width="240" height="300" alt="Креатив для рекламы вакансии швеи" loading="lazy" decoding="async"><figcaption>Швея</figcaption></figure>
 <figure><img src="/works/stazhirovki-md.webp" width="240" height="300" alt="Креатив для рекламы программы стажировок" loading="lazy" decoding="async"><figcaption>Стажировки</figcaption></figure>
-<figure><img src="/works/vyhodnye-md.webp" width="240" height="300" alt="Креатив для рекламы обучения новой профессии" loading="lazy" decoding="async"><figcaption>Новая профессия</figcaption></figure>
+<figure><img src="/works/vyhodnye-md.webp" width="240" height="300" alt="Креатив для рекламы обучения новой профессии" loading="lazy" decoding="async"><figcaption>Профессия</figcaption></figure>
 </div>
 
 **Что работает:** должность самым крупным шрифтом, 2–3 условия списком, зарплата, если она сильная, и понятная кнопка «Откликнуться».

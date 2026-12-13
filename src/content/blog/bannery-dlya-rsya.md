@@ -40,15 +40,15 @@ faq:
 
 Файл — JPG, PNG или GIF до 512 КБ. Баннер можно сделать в 2–3 раза крупнее блока — например, 600×500 вместо 300×250 или 640×960 вместо 320×480: на экранах с высокой плотностью он будет чётким. HTML5-баннер с анимацией — ZIP-архив до 3 МБ, не больше 20 файлов.
 
-<div class="post-cta"><p>Сделаем баннеры для РСЯ во всех размерах за 1–2 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Заказать баннеры</a></div>
+<div class="post-cta"><p>Сделаем баннеры для РСЯ во всех размерах за 1–2 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Заказать баннеры</span><span class="t-short-xs">Заказать</span></a></div>
 
 ## Каким должен быть баннер для РСЯ
 
 <div class="post-works">
 <figure><img src="/works/ultraformer-md.webp" width="240" height="300" alt="Рекламный баннер косметологического аппарата" loading="lazy" decoding="async"><figcaption>Ultraformer</figcaption></figure>
-<figure><img src="/works/microneedling-md.webp" width="240" height="300" alt="Рекламный креатив процедуры микронидлинга" loading="lazy" decoding="async"><figcaption>Microneedling</figcaption></figure>
-<figure><img src="/works/slozhno-ne-dolgo-md.webp" width="240" height="300" alt="Рекламный баннер онлайн-сервиса" loading="lazy" decoding="async"><figcaption>Сложно не значит долго</figcaption></figure>
-<figure><img src="/works/stipendiya-md.webp" width="240" height="300" alt="Рекламный креатив с крупной типографикой" loading="lazy" decoding="async"><figcaption>Тайна стипендии</figcaption></figure>
+<figure><img src="/works/microneedling-md.webp" width="240" height="300" alt="Рекламный креатив процедуры микронидлинга" loading="lazy" decoding="async"><figcaption>Микронидлинг</figcaption></figure>
+<figure><img src="/works/slozhno-ne-dolgo-md.webp" width="240" height="300" alt="Рекламный баннер онлайн-сервиса" loading="lazy" decoding="async"><figcaption>Стратегия</figcaption></figure>
+<figure><img src="/works/stipendiya-md.webp" width="240" height="300" alt="Рекламный креатив с крупной типографикой" loading="lazy" decoding="async"><figcaption>Стипендия</figcaption></figure>
 </div>
 
 1. **Читается за секунду.** На баннере 300×250 помещается 5–7 слов, не больше. Оффер крупно, остальное в объявление.

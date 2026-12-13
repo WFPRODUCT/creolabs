@@ -44,12 +44,12 @@ faq:
 
 <div class="post-works">
 <figure><img src="/works/advokat-md.webp" width="240" height="300" alt="Рекламный креатив адвоката по семейным делам" loading="lazy" decoding="async"><figcaption>Адвокат</figcaption></figure>
-<figure><img src="/works/lazernaya-epilyatsiya-md.webp" width="240" height="300" alt="Креатив для таргета студии лазерной эпиляции" loading="lazy" decoding="async"><figcaption>Лазерная эпиляция</figcaption></figure>
-<figure><img src="/works/angliyskiy-md.webp" width="240" height="300" alt="Рекламный креатив курса английского языка" loading="lazy" decoding="async"><figcaption>Уроки английского</figcaption></figure>
+<figure><img src="/works/lazernaya-epilyatsiya-md.webp" width="240" height="300" alt="Креатив для таргета студии лазерной эпиляции" loading="lazy" decoding="async"><figcaption>Эпиляция</figcaption></figure>
+<figure><img src="/works/angliyskiy-md.webp" width="240" height="300" alt="Рекламный креатив курса английского языка" loading="lazy" decoding="async"><figcaption>Английский</figcaption></figure>
 <figure><img src="/works/operator-chata-md.webp" width="240" height="300" alt="Креатив для рекламы вакансии оператора чата" loading="lazy" decoding="async"><figcaption>Вакансия</figcaption></figure>
 </div>
 
-<div class="post-cta"><p>Сделаем креативы под ваш оффер за 1–2 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Заказать креативы</a></div>
+<div class="post-cta"><p>Сделаем креативы под ваш оффер за 1–2 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Заказать креативы</span><span class="t-short-xs">Заказать</span></a></div>
 
 ## Почему одного креатива мало
 

@@ -52,15 +52,15 @@ faq:
 - у видео — верхние 10% и нижние 20%;
 - у слайдов карусели — верхние 10% и по 10% с боков.
 
-<div class="post-cta"><p>Сделаем креативы для таргета ВК в нужных форматах за 1–2 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener">Заказать креативы</a></div>
+<div class="post-cta"><p>Сделаем креативы для таргета ВК в нужных форматах за 1–2 дня</p><a href="https://t.me/wf_product" target="_blank" rel="noopener"><span class="t-long-xs">Заказать креативы</span><span class="t-short-xs">Заказать</span></a></div>
 
 ## Что повышает кликабельность во ВК
 
 <div class="post-works">
 <figure><img src="/works/vozrast-40-md.webp" width="240" height="300" alt="Креатив для таргета ВКонтакте косметологической клиники" loading="lazy" decoding="async"><figcaption>Уход 40+</figcaption></figure>
-<figure><img src="/works/skidki-md.webp" width="240" height="300" alt="Рекламный креатив акции бьюти-бренда" loading="lazy" decoding="async"><figcaption>Приятные скидки</figcaption></figure>
-<figure><img src="/works/design-experience-md.webp" width="240" height="300" alt="Креатив для рекламы курса дизайна" loading="lazy" decoding="async"><figcaption>Design Experience</figcaption></figure>
-<figure><img src="/works/serial-kontent-md.webp" width="240" height="300" alt="Креатив для таргета про контент для соцсетей" loading="lazy" decoding="async"><figcaption>Сериальный контент</figcaption></figure>
+<figure><img src="/works/skidki-md.webp" width="240" height="300" alt="Рекламный креатив акции бьюти-бренда" loading="lazy" decoding="async"><figcaption>Скидки</figcaption></figure>
+<figure><img src="/works/design-experience-md.webp" width="240" height="300" alt="Креатив для рекламы курса дизайна" loading="lazy" decoding="async"><figcaption>Design UX</figcaption></figure>
+<figure><img src="/works/serial-kontent-md.webp" width="240" height="300" alt="Креатив для таргета про контент для соцсетей" loading="lazy" decoding="async"><figcaption>Контент</figcaption></figure>
 </div>
 
 1. **Нативность.** Креатив, похожий на пост живого человека, листают реже, чем «рекламный баннер». Живые фото и разговорный заголовок работают лучше стоков.
