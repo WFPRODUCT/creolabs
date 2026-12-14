@@ -41,7 +41,7 @@ const more = works.items.length - initial;
       {works.items.map((w, i) => (
         <li class="work reveal" style={`transition-delay:${(i % 6) * 0.05}s`} hidden={i >= initial}>
           <button type="button" class="ava" data-tilt data-src={`/works/${w.file}-lg.webp`} data-name={w.name} aria-label={`Открыть работу ${w.name}`}>
-            <img src={`/works/${w.file}.webp`} srcset={`/works/${w.file}-md.webp 240w, /works/${w.file}.webp 400w`} sizes={works.shape === 'circle' ? '(max-width: 767px) 31vw, (max-width: 1024px) 23vw, 200px' : '(max-width: 1023px) 46vw, 290px'} width="400" height={works.shape === 'portrait' ? 500 : 400} alt={altFor(w.name, i)} loading={i < 6 ? 'eager' : 'lazy'} decoding="async" />
+            <img src={`/works/${w.file}.webp`} srcset={`/works/${w.file}-md.webp 240w, /works/${w.file}.webp 400w`} sizes={works.shape === 'circle' ? '(max-width: 767px) 31vw, (max-width: 1024px) 23vw, 200px' : '(max-width: 1023px) 46vw, 290px'} width="400" height={works.shape === 'portrait' ? 500 : 400} alt={altFor(w.name, i)} loading="lazy" decoding="async" />
           </button>
           <span class="work-name">{w.name}</span>
         </li>
@@ -56,12 +56,12 @@ const more = works.items.length - initial;
     <div class="preview reveal">
       <div class="preview-bg" aria-hidden="true">
         <canvas class="aurora" data-aurora="preview" data-tone="blue"></canvas>
-        {emoji.filter((e) => !e[5]).map((e) => { const t = tile(e); return <span class={t.cls} style={t.style}><img src={`/emoji/${t.f}.png`} width="160" height="160" alt="" loading="lazy" decoding="async" /></span>; })}
+        {emoji.filter((e) => !e[5]).map((e) => { const t = tile(e); return <span class={t.cls} style={t.style}><img src={`/emoji/${t.f}.webp`} width="160" height="160" alt="" loading="lazy" decoding="async" /></span>; })}
         <div class="grain"></div>
       </div>
       <div class="emo-layer" aria-hidden="true">
-        {emoji.filter((e) => e[5]).map((e) => { const t = tile(e); return <span class={t.cls} style={t.style}><img src={`/emoji/${t.f}.png`} width="160" height="160" alt="" loading="lazy" decoding="async" /></span>; })}
-        <span class="emo emo-front emo-mob" style="--r:-14deg;animation-delay:-3.2s"><img src="/emoji/partying-face_1f973.png" width="160" height="160" alt="" loading="lazy" decoding="async" /></span>
+        {emoji.filter((e) => e[5]).map((e) => { const t = tile(e); return <span class={t.cls} style={t.style}><img src={`/emoji/${t.f}.webp`} width="160" height="160" alt="" loading="lazy" decoding="async" /></span>; })}
+        <span class="emo emo-front emo-mob" style="--r:-14deg;animation-delay:-3.2s"><img src="/emoji/partying-face_1f973.webp" width="160" height="160" alt="" loading="lazy" decoding="async" /></span>
       </div>
       <div class="preview-text">
         <h3>{copy.promo.before} <strong>{copy.promo.strong}</strong> {copy.promo.after}</h3>

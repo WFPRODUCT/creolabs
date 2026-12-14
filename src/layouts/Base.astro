@@ -8,11 +8,15 @@ const orgId = `${site.url}/#organization`;
 const org = { '@type': 'Organization', '@id': orgId, name: brand.name, url: `${site.url}/`, logo: `${site.url}/logo.png`, sameAs: [brand.telegram, brand.vk],
       contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', url: brand.telegram, availableLanguage: 'ru' } };
 // Organization goes on every public page; the home page adds WebSite, Service and FAQ; other pages pass their own items
+const priceFrom = Number(copy.post.barPrice.replace(/\D/g, ''));
 const ld = noindex ? null : {
   '@context': 'https://schema.org',
   '@graph': [org, ...(jsonld ? [
     { '@type': 'WebSite', '@id': `${site.url}/#website`, url: `${site.url}/`, name: brand.name, inLanguage: 'ru', publisher: { '@id': orgId } },
     { '@type': 'Service', name: site.h1, serviceType: copy.serviceType, provider: { '@id': orgId }, areaServed: 'RU', url: `${site.url}/`,
+      description: site.description,
+      // real starting price from copy.post.barPrice («1500 ₽»); no ratings are marked up
+      offers: { '@type': 'Offer', url: `${site.url}/`, priceCurrency: 'RUB', price: priceFrom, priceSpecification: { '@type': 'PriceSpecification', minPrice: priceFrom, priceCurrency: 'RUB' } },
       image: works.items.slice(0, 6).map((w) => `${site.url}/works/${w.file}-lg.webp`) },
     { '@type': 'FAQPage', mainEntity: faq.items.map((i) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) },
   ] : []), ...extra],
